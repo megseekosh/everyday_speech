@@ -61,4 +61,6 @@ Note: one p-value, for the burst duration computed likelihood test, was miswritt
 
 Note on the burst metrics: The burst measures in the published paper were computed from an earlier (2023) build of `everyday_cds_ods.csv` (aka not the one here). That build used a prior generation of the 5-minute epoch exports. These files were stored with version control in Box, but earlier versions were lost in the first author's institutional move, so the exact burst values reported in the _paper_ are only accessible in `burstiness_compiled_results.csv`.  `burstiness_compiled_results.csv` is retained as the dataframe of record for the published burst analyses, but you can't rederive it from the `everyday_cds_ods.csv` shared here. Bursts in the code are also computed as 3SDs from _silence_ instead of the recording's mean.
 
+**Note on age and maternal education (Sec 3.1).** The p-value reported for this relationship contains a typo: it should read p = .008, not p = .08. Child age and maternal education were significantly related in this sample. Maternal education is included as a covariate in all models.
+
 Oct 2026: cleaned up repo by removing redundant metadata columns and files, using relative filepaths, fixing typos in codebase, removing non-publisher copies of paper materials to avoid copyright issues.
