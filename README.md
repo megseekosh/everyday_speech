@@ -63,4 +63,6 @@ Note on the burst metrics: The burst measures in the published paper were comput
 
 **Note on age and maternal education (Sec 3.1).** The p-value reported for this relationship contains a typo: it should read p = .008, not p = .08. Child age and maternal education were significantly related in this sample. Maternal education is included as a covariate in all models.
 
+**Note on the nap analysis (Sec 4.3, Supp. IV).** In this exploratory analysis, sleep durations were computed incorrectly, and the reported relationship between nap duration and vocabulary does not hold with the correct durations. No other results in the paper depend on this analysis.
+
 Oct 2026: cleaned up repo by removing redundant metadata columns and files, using relative filepaths, fixing typos in codebase, removing non-publisher copies of paper materials to avoid copyright issues.
